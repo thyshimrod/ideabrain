@@ -74,6 +74,8 @@ Une façon d'échanger qui s'est répétée jusqu'à devenir la norme, née d'un
 ## Idées en exploration
 - [[202611151804 Le rituel du bonjour - soin, angoisse ou contrôle]] : ce que révèle un rituel quotidien du couple quand on l’arrête
 - [[202611151111 Le contrat de relation à renégocier]] : la crise comme signal d’un contrat implicite périmé
+- [[202611251938 Le couple ne manque pas de communication, il manque de ce qu'il tait]] : le non-dit du couple, gardé par le Sois fort, la peur du rejet et les méconnaissances du partenaire « qui va bien »
+- [[202612030947 Ce n'est pas la force qui ment, c'est ce qu'elle exclut]] : le Sois fort protège la liberté du 7, la façade admirée nourrit l'imposture ; le mensonge n'est pas dans la force mais dans ce qu'elle exclut
 
 > [!Box]+ Articles et contenus AT (versions de référence)
 > ```dataview

@@ -38,6 +38,9 @@ tags:
 
 ## Idées en exploration
 - [[202611152159 L'indépendance n'est pas l'autosuffisance]] : en Kegan 4, la dépendance devient choisie, pas supprimée ; l'autosuffisance est l'ombre du stade
+- [[202611262306 Après le lâcher-prise, l'identité se construit plus qu'elle ne se découvre]] : la phase de renew selon le stade ; en Kegan 5, une identité habitée et tenue comme provisoire
+- [[202611291547 La limite qui sépare devient la limite qui habite]] : la limite change de fonction de Kegan 3 à 4 (séparer, puis habiter) ; la colère de transition est un échafaudage, et la maison fermée au regard est l'ombre du stade 4
+- [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] : en Kegan 3, « pour les autres » veut dire « selon les autres » ; le passage vers 4 sépare la direction du geste de sa source, et le pourquoi ne se prête pas à qui sort de la conformité
 
 > [!Box]- Notes taguées pas encore listées ici
 > ```dataview

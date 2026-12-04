@@ -81,6 +81,9 @@ tags:
 ## Idées en exploration
 - [[202611151801 L'adolescence, une relation à mettre à jour]] : le parent qui ne met pas à jour sa relation à l’enfant qui grandit
 - [[202611151803 Le retour vers le partenaire]] : l’étape que le développement personnel n’enseigne pas
+- [[202611262306 Après le lâcher-prise, l'identité se construit plus qu'elle ne se découvre]] : après la release, l'identité ne se déterre pas, elle se construit, s'essaie et se fait reconnaître
+- [[202611271224 Une identité nouvelle tient par ses témoins, à commencer par le partenaire]] : le renew a besoin de témoins ; le partenaire en est le premier, pas le seul
+- [[202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles]] : le renew ne jette pas tous les rôles, il en re-signe certains ; le problème n'est pas le rôle mais la fusion, et l'engagement fait tenir l'identité nouvelle
 
 ## Mes contenus
 ### Zoimmeisdess

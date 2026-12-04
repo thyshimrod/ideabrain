@@ -17,6 +17,9 @@ tags:
 
 ## Comment ce dossier fonctionne
 
+> [!important] Relier l'atelier au reste du projet
+> Lire [[Directives]] avant chaque session. Les décisions vont dans le journal **et** dans la boîte d'entrée de [[Feuille de route Couple intégral]] (ou de [[Feuille de route Integral Pathways]] si elles ne concernent pas le couple) ; les sujets repérés en veille vont dans [[Radar des sujets]]. L'agent Tisserand relit ce dossier chaque dimanche.
+
 Chaque fichier traite un seul thème et peut être modifié par moi. Quand une session de travail fait bouger quelque chose, le fichier concerné est mis à jour et une ligne est ajoutée au journal. Les anciens prompts de reprise (juin, juillet 2026) restent la mémoire du chemin ; ce dossier devient la référence courante.
 
 Ordre de lecture pour une IA qui reprend le travail : 01, puis 02, 03, 04. Les autres fichiers à la demande.
@@ -44,6 +47,8 @@ Ordre de lecture pour une IA qui reprend le travail : 01, puis 02, 03, 04. Les a
 | 17 | [[17 - Saison 0]] | Les dix-huit premières vidéos : qui je suis, notions simples, scènes de *Hors Jeu*, autres chemins, ordre de publication |
 | 18 | [[18 - Profils et site]] | Textes des profils Instagram, TikTok, Threads, et maquette du site |
 | 19 | [[19 - Tendance authenticité et IA]] | La saturation par l'IA, la réaction des plateformes, ce que ça change pour le projet |
+| 20 | [[20 - Sujets de shorts]] | Dix sujets tirés de « Articles à écrire », chacun avec une question pour parler sans texte |
+| 21 | [[21 - Charte de voix]] | Le ton de mes vidéos et textes courts : partir de moi, douceur, pas d'injonction ; avec un texte à copier dans d'autres discussions |
 
 ## Étapes prévues
 

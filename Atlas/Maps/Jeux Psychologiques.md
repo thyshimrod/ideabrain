@@ -36,6 +36,7 @@ tags:
 
 ## Idées en exploration
 - [[202611152222 La peur de perdre fabrique le Sauveur]] : le don réglé sur la peur, la créance silencieuse et le débordement, dans un couple aux deux demandes muettes
+- [[202611251930 La limite entendue comme un désamour]] : le jeu comme marqueur d'identité du couple et source de reconnaissance, que la limite retire
 
 ## Mes contenus sur les jeux
 - [[zoimmeisdess AT jeux|Pourquoi on joue dans la relation]] : article Zoimmeisdess

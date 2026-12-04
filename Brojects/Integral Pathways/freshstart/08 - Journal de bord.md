@@ -12,6 +12,66 @@ tags:
 
 Une entrée par session de travail : ce qui a bougé, ce qui a été décidé, ce qui reste ouvert. La plus récente en haut.
 
+## 2026-12-03 · Article 6 de la saison 1 en brouillon
+
+Suite de l'article 1, choisie parce qu'elle était annoncée à sa fin et qu'elle répond au premier commentaire reçu (« faut-il parler du contrat en début de relation ? ») : [[202612031547 On n'écrit le contrat du couple qu'au moment du divorce]] (environ 1 000 mots). Ouverture sur la question de la lectrice ; annonce de l'article 10 (les trois auteurs) en fin de texte. Statut « brouillon » dans [[Articles à écrire]]. Ordre de la série proposé : 1, 6, 10.
+
+## 2026-12-01 · Article 1 de la saison 1 en brouillon
+
+Premier article de la démarche « la profondeur d'abord » : [[202612011445 Tu as changé - la plainte d'un contrat que personne n'a signé]] (saison 1, n° 1, environ 1 450 mots), écrit à partir de [[202611151111 Le contrat de relation à renégocier]] et de son analyse, avec la [[21 - Charte de voix]]. Rangé dans `Brojects/Integral Pathways/Contents`, statut « brouillon » dans [[Articles à écrire]].
+À relire par Pascal : trois passages personnels proposés (signalés en tête de note), à garder seulement s'ils sont vrais ; références à vérifier (Sager, Jackson, Perel). Une découpe en quatre shorts est esquissée dans les notes de travail de l'article.
+**v2 le même jour**, après le retour de Pascal (texte trop IA : séquencement trop propre, phrases hachées ; partie « Ce qui s'ouvre » trop narrative). Le corps passe dans le logos, le pathos est regroupé au début et à la fin, le récit du divorce devient un argument. La v1 est gardée dans `Contents/Versions`. Repère pour les prochains textes de fond : séparer logos et pathos, éviter les fragments en rafale.
+**v3 puis v4** : relecture critique (une seule idée par article, entrer par une scène, risque de lecture genrée de l'exemple, limite du mot « contrat »). La v4 (environ 1 200 mots) tient sur la scène du repas du soir ; les quatre auteurs, le divorce et la clause de révision sont renvoyés vers leurs articles. Pas de clause personnelle de Pascal : le passage « on ne s'enferme pas » est retiré.
+**Décision** : publication sur les deux Substack, français et anglais (version anglaise adaptée plutôt que traduite). Portes d'entrée : shorts, carrousel, et une version longue redite en vidéo à envisager.
+
+## 2026-11-27 · Charte de voix et scripts v2
+
+Retour de Pascal sur les scripts : justes sur le fond, mais ils ne lui ressemblent pas. Trop extérieurs (« on t'a dit que… ») et un peu tranchants ; il manque la douceur, la bienveillance envers soi (chacun fait avec ce qu'il peut voir, selon son niveau de conscience et son histoire), la profondeur, et sa propre voix. Il mène un petit combat contre les injonctions des vidéos du marché. Version validée de la vidéo « La communication, la clé du couple ? ».
+Décisions : création de [[21 - Charte de voix]] (sept repères, un exemple avant / après, un texte à copier dans d'autres discussions ; aussi dans le projet Cowork). Le vivier précédent est archivé tel quel dans [[Vidéos à faire - v1 2026-11-26]] ; [[Vidéos à faire]] est réécrit avec la charte en tête et les dix-huit scripts en version 2 (statut « script v2 à relire » ; les passages personnels sont des propositions, à garder seulement s'ils sont vrais).
+Question ouverte : fin de vidéo par une question tournée vers soi, ou par une ouverture qui ne demande rien ? Les deux coexistent dans la v2.
+
+## 2026-11-26 · Vivier de vidéos : l'agacement
+
+Troisième thématique dans [[Vidéos à faire]], à partir de l'analyse [[202611262315 La baguette magique de la tranquillité - analyse]] et de la note [[202611262316 L'agacement me désigne avant de désigner l'autre]] : six vidéos (la baguette magique, les quatre adresses de l'agacement, « il me met en colère », « c'est ton problème », se calmer seul puis à deux, l'ombre croisée du 7 et du 6). Chaque vidéo a déjà son article (saison 2, n° 21 à 24 ; saison 1, n° 24) : aucun ajout dans [[Articles à écrire]]. Ligne ajoutée en boîte d'entrée de la feuille de route Couple intégral.
+
+## 2026-11-26 · Vivier de vidéos : la limite
+
+Deuxième thématique dans [[Vidéos à faire]], à partir de [[202611251930 La limite entendue comme un désamour]] : six vidéos sur la limite entendue comme un désamour (le « change back », la limite qui touche au « nous », les jeux comme contact, la honte de la limite posée d'en haut, limite / demande / règle, la clause de révision). Articles liés : saison 2, n° 13 à 16 ; ajout des n° 17 et 18 pour les deux vidéos qui n'avaient pas d'article. Ligne ajoutée en boîte d'entrée de la feuille de route Couple intégral.
+
+## 2026-11-26 · Vivier de vidéos
+
+**Décision** : un vivier des idées de vidéos, rangées par thématique, chaque vidéo avec son accroche, son message, l'article lié et un script d'exemple d'environ une minute : [[Vidéos à faire]] (dans `Atlas/Maps`, à côté de [[Articles à écrire]]).
+
+**Fait** : première thématique, la communication dans le couple, tirée de [[202611251938 Le couple ne manque pas de communication, il manque de ce qu'il tait]] : six vidéos. Deux articles ajoutés à la saison 1 (n° 18 et 19) pour que chaque vidéo ait son article. Proposition notée dans la boîte d'entrée de [[Feuille de route Couple intégral]].
+
+**À trancher par Pascal** : la règle « pas de nouveau fichier de structure sans en retirer un » ; les anciennes maps [[Videos]] et [[instaVideo]], ainsi que [[20 - Sujets de shorts]], pourraient être fondues dans ce vivier.
+
+## 2026-11-20 · Report de *Remise en jeu* et démarche éditoriale
+
+***Remise en jeu*** : publication repoussée au **4 décembre**. À réception de l'exemplaire, relecture et réécriture avec une police plus grande. Les mentions du 21/11 dans [[18 - Profils et site]] et [[13 - Ligne éditoriale - étage 1]] sont à lire comme « 4/12 ».
+
+**Décision** : relancer l'écriture d'articles Substack mi-longs et longs, puis en découper les shorts TikTok et Instagram. « J'ai besoin de profondeur, et ensuite je découperai. » Les [[20 - Sujets de shorts]] deviennent une liste d'articles à écrire d'abord.
+
+## 2026-11-20 · Centralisation (session hors atelier)
+
+**Contexte** : beaucoup de production dans plusieurs ateliers ; besoin d'une vue haute pour prioriser et choisir.
+
+**Créé** : [[Directives]] (à lire avant chaque session), [[Feuille de route Couple intégral]] (le détail de la montagne et l'échelle d'offre, la boîte d'entrée du couple), [[Radar des sujets]] (sujets vus ailleurs, températures, impulsions). [[Feuille de route Integral Pathways]] devient la vue haute du portefeuille.
+
+**Règle** : les décisions de cet atelier vont ici **et** dans la boîte d'entrée de la feuille de route concernée ; les sujets de veille vont dans le radar. Un agent, le Tisserand, relit ce dossier chaque dimanche et écrit une revue dans `Efforts/Pilotage/Revues`.
+
+## 2026-11-20 · Dix sujets de shorts
+
+**Fait** : lecture de [[Articles à écrire]] (quatre saisons, 36 propositions) et sélection de dix sujets dans la cible, chacun avec une question pour parler sans texte. Voir [[20 - Sujets de shorts]]. Pas de priorisation : l'enjeu est d'être visible.
+
+## 2026-11-11 · Les scripts ne passent pas
+
+**Constat de Pascal** : une seule vidéo tournée en dix jours. Les scripts de [[17 - Saison 0]] sonnent écrits ; lus, ils donnent une parole saccadée et peu vivante. Des peurs demeurent.
+
+**Lecture** : le problème de forme est réel (un texte écrit se lit mal à voix haute, même bien écrit), et Pascal est un orateur qui improvise (conférences, vidéos longues), pas un lecteur. Changer de méthode plutôt que d'insister.
+
+**Pistes proposées** : parler sans texte à partir d'une question ; format interview (quelqu'un pose la question) ; une vidéo longue découpée en courts ; scripts réécrits à partir de sa propre parole transcrite.
+
 ## 2026-11-03 · Tendance authenticité
 
 **Fait** : recherche sur la saturation des réseaux par l'IA et le retour de l'authentique, voir [[19 - Tendance authenticité et IA]]. Le courant existe ; la migration vers Substack est une lecture trop simple ; ce qui devient rare, c'est la confiance dans une personne réelle. Les choix du projet (face caméra, image brute, histoire vécue, contact direct) vont dans ce sens. Vigilance : redire les scripts écrits avec l'IA avec ses propres mots.

@@ -6,6 +6,14 @@ tags:
   - moi
   - psy
 ---
+
+# 2026-12-01
+## Transcription
+*Transcribed from whipscribe-2026-12-01T16-35-38.webm on 2026-12-01 16:37*
+
+Aujourd'hui il y avait de la honte quand je venus voir Regina. Comme célébration sur le fait de pouvoir partager plus avec Aidan mes angoisses, mes peurs, notamment j'ai partagé le fait que avec sa mère c'était compliqué. C'est à dire que je faisais semblant de m'en foutre mais en vrai ça me touchait. Voilà donc c'était une bonne preuve de vulnérabilité et je vois que je vais plus là dedans. La honte de ne pas avancer sur mes sujets, de ne pas avancer en activité, très bien. Finalement il y avait une peur de l'échec parce que c'est un sujet qui est important pour moi. Vu dans le passé que c'est quelque chose d'important pour moi, j'ai donné l'autorisation, notamment j'ai écrit un livre mais il n'y avait pas d'échec possible puisque je faisais et ensuite je publiais et je ne compte pas le nombre de livres que j'ai vendus etc. Il n'y a pas d'échec alors que là potentiellement il y a d'échecs sur quelque chose qui est important pour moi. Voilà. A été voir aussi que le fait de porter une amure de super héros, d'ailleurs c'est assez rigolo parce que j'ai pas mal de t-shirts dans ma garde robe de super héros, Superman, Captain America etc. En fait ça me faisait vivre quelque chose de faux. Voilà. Et du coup ça impacte mon estime de moi parce que je sais que tout ce que je renvoie aux autres est faux. Donc du coup mon estime de moi parce que je suis fake. Voilà. Ça c'est intéressant. Et de voir aussi que je ne suis pas incarné dans mon projet. C'est-à-dire que ça m'appelle les ateliers de manifestation où en fait tu penses à ce qui est important pour toi et tu le ressens profondément chez toi et tu vois ce que ça allume comme émotion. Je pense qu'il y a quelque chose de cet ordre là à faire c'est-à-dire que aujourd'hui c'est très cérébal, ce projet très cérébral, c'est très imagé, c'est un projet etc. Donc c'est de la vision mais c'est pas habité dans le corps. Et aujourd'hui j'ai besoin de l'habiter dans le corps. Donc il y a une double action. Il y a une action de continuer à aller dans la vulnérabilité pour être dans le vrai. Et une action de incarné, donc sûrement de faire un exercice où je visualise le futur, ce que j'ai envie de faire, ma vision etc. et de ressentir. Voilà.
+
+
 # 2026-11-09
 
 ## Transcription

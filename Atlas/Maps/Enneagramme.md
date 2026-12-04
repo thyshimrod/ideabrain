@@ -127,6 +127,7 @@ Pour aller plus loin : section « Aide pour le 7 » de [[Enneagramme - Intégrat
 
 ## Idées en exploration
 - [[202611152245 L'estime du 7 suspendue à l'étincelle dans les yeux de l'autre]] : une estime du 7 suspendue au reflet, et des outils à lire par ce qu'ils font à chaque armure
+- [[202612030947 Ce n'est pas la force qui ment, c'est ce qu'elle exclut]] : le Sois fort protège la liberté du 7, la façade admirée nourrit l'imposture ; le mensonge n'est pas dans la force mais dans ce qu'elle exclut
 
 ## Mes contenus
 - [[MOA Vivre pleinement son 7]] — livre Éveil 7

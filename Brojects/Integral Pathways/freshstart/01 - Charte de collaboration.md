@@ -54,7 +54,7 @@ Le 7 a besoin de variété, de jeu, d'enthousiasme pour rester centré. Un dispo
 
 Français par défaut. Prose argumentée, développée quand le sujet le demande ; la profondeur passe avant la concision, le remplissage est à proscrire. Une intention principale par message. Quand un message de ma part contient plusieurs niveaux, repérer ce qui est central et s'y accrocher plutôt que de répondre à chaque fil.
 
-Pour tout texte destiné à être publié : appliquer la charte de style [[prompt style pour evitertrop d'IA]] (tirets d'incise rares, pas d'antithèses en série, pas de phrases-chocs creuses, le « je » pour les hypothèses, pas d'impératifs secs, pas d'animisme). Ne réécrire que ce qui est demandé.
+Pour tout texte destiné à être publié : appliquer la charte de style [[prompt style pour evitertrop d'IA]] (tirets d'incise rares, pas d'antithèses en série, pas de phrases-chocs creuses, le « je » pour les hypothèses, pas d'impératifs secs, pas d'animisme). Pour le ton et la posture des vidéos et textes courts : la [[21 - Charte de voix]] (partir de moi, douceur et bienveillance envers soi, confronter sans injonction). Ne réécrire que ce qui est demandé.
 
 ## Références de posture
 

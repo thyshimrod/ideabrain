@@ -13,20 +13,27 @@ tags:
 > **Cible** : adultes de 35 à 50 ans, déjà engagés dans un travail sur soi, bloqués sur des schémas relationnels qui se répètent.
 > **Positionnement** : auteur de fond et accompagnant du « couple intégral », entre Esther Perel et Martin Ucik.
 
+> [!check]- Décisions prises (détail dans [[Directives]])
+> - Le **couple** est la première cible ; porte d'entrée : la zone des six ans ; premier client : la personne qui vient seule.
+> - **Coaching** individuel, en groupe et en couple, séances tous les quinze jours. **Pas d'app** pour l'instant.
+> - Guide *Which Role* : en vente, sujet clos.
+> - *Remise en jeu* : Camp 1, publication le 4/12/2026.
+> - Démarche éditoriale : des articles Substack mi-longs et longs d'abord, découpés ensuite en shorts.
+> - On construit d'abord le bas de l'échelle d'offre : passant, curieux, pratiquant.
+
 > [!warning] Décisions ouvertes
-> - [ ] Coaching individuel ou app d'accompagnement pour les 6 prochains mois ? → [[202607310916 reprise stratégie]]
 > - [ ] Noms de marque : Substack EN (Integral Pathways ou Out of the Game ?) et Substack FR (Éveil Vivant ?)
-> - [ ] Prix du guide : 13 € ou 17 € ?
-> - [ ] Place du Livre 2 dans la montagne : Camp 1 ou Camp 5 ?
+> - Les autres questions en suspens : [[06 - Questions ouvertes]]
 
 ## Pilotage
-- **Feuille de route (chantiers en cours, par camp, boîte d'entrée)** : [[Feuille de route Integral Pathways]]
-- Articles à écrire, par saison et par camp : [[Articles à écrire]]
-- Reprise IA courante : [[202607310916 reprise stratégie]]
-- Vision de fond (montagne, 6 camps) : [[202606152035 reprise archi + module 1 + livre suivant]] · [[202606151125 Vision globale + Architecture camps révisée]]
+- **Directives communes** (à lire avant toute session) : [[Directives]]
+- **Vue d'ensemble** : [[vision]] · [[Vision - carte]]
+- **Vue haute, où l'on choisit** (portefeuille, 3 chantiers en cours) : [[Feuille de route Integral Pathways]]
+- **Couple intégral, où l'on travaille** (échelle d'offre, camps, boîte d'entrée) : [[Feuille de route Couple intégral]]
+- **Viviers** : [[Articles à écrire]] · [[Radar des sujets]] · [[Analyses]]
+- **Atelier marketing, Instagram, offre** : [[00 - Freshstart]] · [[08 - Journal de bord]]
+- **Revues hebdomadaires** (agent Tisserand, le dimanche) : `Efforts/Pilotage/Revues`
 - Chiffres : [[follow substack]]
-- Contexte pour l'IA : [[prompt context integral pathways]] *(à mettre à jour avec la vision 2026)*
-- Instagram / YouTube : [[202609111747 reprise couple integral - insta - archi]] · [[contexte insta]]
 
 ## Gamme
 - [[Couple intégral]] : la montagne, les 6 camps, les produits
@@ -60,3 +67,4 @@ Vue complète par série : [[Publications]]
 > - Éveil Vivant, MVASE : [[MOA Eveil vivant]] · [[Eveil Vivant - Mieux vivre avec ses émotions]]
 > - De la trilogie à une offre premium : [[202601121230 de la trilogie une offre premium]]
 > - Revue vision et démarche (avril 2026) : [[202604271224 vision & discussion]]
+> - Reprises IA (juin, juillet, septembre 2026), remplacées par [[00 - Freshstart]] et [[Directives]] : [[202607310916 reprise stratégie]] · [[202606152035 reprise archi + module 1 + livre suivant]] · [[202606151125 Vision globale + Architecture camps révisée]] · [[prompt context integral pathways]] · [[202609111747 reprise couple integral - insta - archi]] · [[contexte insta]]

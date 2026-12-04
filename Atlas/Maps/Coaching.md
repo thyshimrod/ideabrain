@@ -86,6 +86,7 @@ tags:
 - [[202611152245 L'estime du 7 suspendue à l'étincelle dans les yeux de l'autre]] : un outil soigne une armure et en conforte une autre ; l'estime du 7 dépend du reflet
 - [[202611151805 La gratitude par le besoin nourri]] : une estime de soi fondée sur la capacité à se nourrir
 - [[202611151130 Prêter le méta au couple en crise]] : le tiers et la structure qui tiennent le recul que le couple n’a pas encore
+- [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] : demander d'où l'on agit plutôt que vers qui ; ne pas prêter son pourquoi à la personne qui sort de la conformité, et lire son refus comme un signe d'auto-autorat
 
 ## Mes contenus
 - [[Zoimmeisdess]] — hub du projet

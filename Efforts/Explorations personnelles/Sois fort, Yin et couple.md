@@ -115,3 +115,20 @@ Les cocher au fil des semaines, et noter dans le journal ce qui se passe.
 - C'est exactement le mécanisme : remarquer l'impatience, la laisser passer, rester. La version corporelle du petit garçon qui n'a plus besoin de mettre l'émotion dans la boîte.
 
 **Pour la suite** : rien de plus. Exercice 01 + yoga yin + la liste des croyances, à remplir au fil de l'eau. Le rituel de la boîte se fait à mon rythme, avec Regina.
+
+### 2026-11-20 : relecture de l'exercice 02
+
+- 5 croyances remplies avec leur origine, ce qu'elles protègent et ce qu'elles coûtent. Deux sources : ma mère (admiration, action permanente, émotions non admises) et mon père (le rôle d'homme qui porte).
+- Toutes protègent de la même chose : le jugement, la honte, le rejet. Ce sont des stratégies pour être aimé.
+- Prise de conscience : la peur se traiterait simplement, mais la honte la recouvre et la rend inaccessible. Les croyances sont des « masques énergivores ».
+- L'exercice a touché la honte : signe qu'il travaille.
+- **Suite** : une seule croyance, la plus intense (« il faut être fort pour être admiré », 8). Trouver ce que j'aimerais croire, faire une petite expérience de vulnérabilité, l'apporter à Regina. Détail dans [[Exercice 02 - Les croyances du Sois fort]].
+- L'exercice 01 (bilan prévu le 18/11) n'a pas encore été rempli : à faire, même en quelques lignes.
+
+### 2026-11-20 (suite) : bilan de l'exercice 01
+
+- **Ça bouge** : je rattrape mes « oui, mais », je demande à Aydan si elle veut mon avis, je choisis parfois le silence en me demandant « pour elle ou pour moi ? », et j'entends ses rappels (« tu crois que je ne sais pas faire ? ») comme utiles. Elle est surprise et contente. Moi, j'ai le confort de ne plus tout tenir.
+- **Ce qui résiste** : le costume de « celui qui sait » au travail, qu'il est difficile de retirer en sortant ; et le retour au Sois fort quand Aydan traverse des moments difficiles.
+- **Lien** : « ramener ma fraise » pour être utile et admiré = la croyance n°1 de l'exercice 02.
+- **Vigilance** : ne pas m'effacer. Le Yin n'est pas la soumission ; on cherche un équilibre où chacun compte.
+- **Suite** : je continue l'exercice 01 avec un nouveau centre d'attention, l'équilibre (silence choisi ou effacement ? « mon avis, pas la vérité » ; présent ou porter ?). Le tableau ne marche pas : passage à une note vocale hebdomadaire transcrite.

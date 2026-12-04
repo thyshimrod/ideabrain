@@ -88,6 +88,8 @@ tags:
 ## Idées en exploration
 - [[202611151805 La gratitude par le besoin nourri]] : une estime de soi fondée sur la capacité à se nourrir
 - [[202611151147 Renégocier le contrat à partir des besoins]] : relire chaque clause du contrat comme un mélange de besoins, et trier ce que le couple doit porter
+- [[202611261838 Dire sa peur sans faire de l'autre son juge]] : « je me sens jugé » est une évaluation de l'autre ; dire la peur comme sienne, et la figure qu'on superpose au partenaire
+- [[202611262316 L'agacement me désigne avant de désigner l'autre]] : le stimulus et la cause appliqués au désir de changer l'autre ; retrouver le besoin de paix derrière l'exigence, puis passer de l'exigence à la demande
 
 ## Mes contenus
 - Écrits

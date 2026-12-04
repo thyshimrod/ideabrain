@@ -33,9 +33,10 @@
   ],
   "textFontFamily": "",
   "interfaceFontFamily": "",
-  "theme": "moonstone",
+  "theme": "obsidian",
   "accentColor": "#8b6df0",
   "showViewHeader": true,
   "nativeMenus": true,
-  "monospaceFontFamily": ""
+  "monospaceFontFamily": "",
+  "showRibbon": true
 }

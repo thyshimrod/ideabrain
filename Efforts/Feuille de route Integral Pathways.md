@@ -12,8 +12,8 @@ tags:
   - business
 ---
 > [!abstract]+ # Feuille de route Integral Pathways
-> Le seul endroit où vivent les travaux à faire (articles, vidéos, livres, offres) et les explorations à mener pour compléter chaque camp de la montagne. Le but : finir des choses vendables, pas en ouvrir de nouvelles.
-> **Liens :** [[Integral Pathways]] · [[Couple intégral]] · [[Articles à écrire]] · [[Analyses]] · [[Offre de coaching]]
+> La **vue haute** : tout le portefeuille, et les 3 chantiers en cours, tous projets confondus. C'est ici que Pascal choisit. Le détail de la montagne (camps, échelle d'offre, boîte d'entrée du couple) vit dans [[Feuille de route Couple intégral]]. Le but : finir des choses vendables, pas en ouvrir de nouvelles.
+> **Liens :** [[Directives]] · [[Feuille de route Couple intégral]] · [[Radar des sujets]] · [[Vision - carte]] · [[Integral Pathways]] · [[Couple intégral]] · [[Articles à écrire]] · [[Analyses]] · [[Offre de coaching]]
 
 > [!warning]+ Règles du jeu (contre la dispersion)
 > 1. **Trois chantiers en cours, pas un de plus.** Pour en démarrer un, on en termine un, ou on l'abandonne explicitement (déplacé en « Abandonné » avec une ligne de raison).
@@ -26,9 +26,21 @@ tags:
 
 | Chantier | Type | Camp | Fini quand | Prochaine action | Échéance |
 |---|---|---|---|---|---|
-| *Proposition à valider :* Livre 2 *Remise en jeu* | livre | 1 | le livre est publié et en vente | trancher sources, langue et lieu de publication ([[202610121000 main propre]]) | |
-| *Proposition à valider :* [[Offre de coaching]] | offre | 1 | la page d'offre est en ligne, le lien est dans les deux livres | trancher coaching ou app | |
-| *Proposition à valider :* Saison 1 d'articles « Le contrat invisible du couple » | articles | 1 | les 5 premiers articles sont publiés | écrire « Tu as changé : la plainte d'un contrat que personne n'a signé » | |
+| *Proposition à valider :* Livre 2 *Remise en jeu* | livre | 1 | le livre est publié et en vente | publication le 4/12 (police agrandie après relecture de l'exemplaire), puis préparer le lancement ([[202610121000 main propre]]) | 2026-12-04 |
+| *Proposition à valider :* [[Offre de coaching]] | offre | 1 | la page d'offre est en ligne, le lien est dans les deux livres | décidé : coaching individuel, en groupe, en couple, pas d'app ; écrire la page d'offre | |
+| *Proposition à valider :* Saison 1 d'articles « Le contrat invisible du couple » | articles | 1 | les 5 premiers articles sont publiés | écrire « Tu as changé : la plainte d'un contrat que personne n'a signé » (mi-long), puis en découper les shorts | |
+
+## 🗂️ Le portefeuille
+Un coup d'œil sur chaque projet. Le détail vit dans la page de chaque projet.
+
+| Projet | Où ça vit | Où il en est |
+|---|---|---|
+| **Couple intégral** (la montagne, 6 camps) | [[Feuille de route Couple intégral]] · [[Couple intégral]] | Camp 1 en vente, *Remise en jeu* le 4/12 ; camps 2 à 6 à construire |
+| **Marketing, Instagram, offre** (atelier Freshstart) | [[00 - Freshstart]] · [[08 - Journal de bord]] | étage 1 (passant) en construction : saison 0, sujets de shorts ; offre 1 posée |
+| **Substack anglais** | [[Publications]] · [[Articles à écrire]] | séries publiées ; vivier de 4 saisons |
+| **Éveil 7** | [[Eveil 7]] | publié par chapitres |
+| **L'Essaim** (cercles, communauté, séminaires) | [[Vision - carte]] | en dormance |
+| **Idées et sujets à venir** | [[Analyses]] · [[Radar des sujets]] | l'agent d'analyse tourne 2 fois par jour ; radar ouvert le 20/11 |
 
 ## ⏭️ Prêt à démarrer (par ordre de priorité)
 
@@ -37,68 +49,21 @@ tags:
 3. Saison 2 d'articles « Quand l'un change »
 4. Offre « relecture du contrat » (à partir de la saison 1 et des trois analyses sur le contrat)
 
-## 🏔️ Par camp : ce qui existe, ce qui manque
-
-### Camp 1 · Apaisement : sortir des jeux
-- **Question** : qu'est-ce qu'on fait, et qu'on refait en boucle ?
-- **Existe** : *Hors Jeu* (en vente) · guide *Which Role* (en vente) · *Remise en jeu* (en relecture) · série d'articles sur les scènes · [[Camp 1]]
-- **Manque pour être complet** : l'offre de coaching en dernière page des livres · l'égogramme comme outil d'auto-diagnostic · des articles sur les protocoles concrets par situation · l'article d'introduction du camp
-- **Travaux identifiés** : Saison 1 d'articles ([[Articles à écrire]]) · guide « du conflit au contrat » · offre « relecture du contrat » avec la carte des besoins du contrat
-- **Explorations à mener** : comment prêter le méta à un couple en crise sans faire à sa place ([[202611151130 Prêter le méta au couple en crise]]) · la relecture du contrat par les besoins ([[202611151147 Renégocier le contrat à partir des besoins]])
-
-### Camp 2 · La honte invisible
-- **Question** : qu'est-ce qu'on cache ?
-- **Existe** : des notes et une analyse, aucun produit
-- **Manque pour être complet** : un premier produit (guide ou parcours court) · l'article d'introduction du camp
-- **Travaux identifiés** : Saison 3 d'articles · parcours « honte et corps »
-- **Explorations à mener** : la honte qui se montre, qui se cache ou qui s'anesthésie par le corps ([[202611151800 La honte qui se montre par le corps]]) · la honte comme organisatrice des jeux du Camp 1
-
-### Camp 3 · Les héritages
-- **Question** : d'où ça vient ?
-- **Existe** : aucune production dédiée
-- **Manque pour être complet** : un angle d'entrée et un premier produit · l'article d'introduction du camp
-- **Travaux identifiés** : articles « Le rituel de ta mère est dans ton téléphone » et « Les trois auteurs cachés de ton couple »
-- **Explorations à mener** : les rituels et loyautés transmis d'une génération au couple ([[202611151804 Le rituel du bonjour - soin, angoisse ou contrôle]])
-
-### Camp 4 · Différenciation
-- **Question** : qui sommes-nous l'un pour l'autre ?
-- **Existe** : des notes et quatre analyses, aucun produit
-- **Manque pour être complet** : un premier produit · l'article d'introduction du camp
-- **Travaux identifiés** : Saison 2 d'articles · atelier « mettre à jour nos relations » (couple et adolescent) · accompagnement du « retour au couple » · parcours « rituels du couple » · module « se reconnaître sans se prouver »
-- **Explorations à mener** : la relation comme troisième entité à mettre à jour ([[202611151803 Le retour vers le partenaire]], [[202611151801 L'adolescence, une relation à mettre à jour]]) · la différenciation au quotidien par les rituels · le chantier Ennéagramme appliqué au couple (E1 à E5)
-
-### Camp 5 · Éros et incarnation
-- **Existe** : esquisse dans [[202606151125 Vision globale + Architecture camps révisée]]
-- **Explorations à mener** : à ouvrir seulement quand les camps 1 à 4 ont chacun un produit
-
-### Camp 6 · Sens
-- **Existe** : esquisse
-- **Explorations à mener** : idem
-
-### Transversal
-- Questionnaire d'orientation par symptômes · carte visuelle de la montagne · un article d'introduction par camp
+## 🏔️ Par camp
+Déplacé le 20/11/2026 dans [[Feuille de route Couple intégral]], avec l'échelle d'offre.
 
 ## 📥 Boîte d'entrée (à trier en revue hebdo)
-Propositions déposées par l'agent d'analyse ou par Pascal. À chaque revue : passer en « Prêt à démarrer », rattacher à un camp ci-dessus, ou supprimer.
+Propositions qui ne concernent pas le couple (Éveil 7, hors montagne, marketing général, Essaim). Celles du couple vont dans la boîte d'entrée de [[Feuille de route Couple intégral]] ; les lignes du couple y ont été déplacées le 20/11/2026. À chaque revue : passer en « Prêt à démarrer », rattacher à un projet du portefeuille, ou supprimer.
 
 | Date | Proposition | Type | Camp | Source |
 |---|---|---|---|---|
-| 2026-11-15 | Accompagnement « relecture du contrat » | offre | 1 | [[202611151111 Le contrat de relation à renégocier]] |
-| 2026-11-15 | Guide « du conflit au contrat » | produit | 1 | [[202611151130 Prêter le méta au couple en crise]] |
-| 2026-11-15 | Carte des besoins du contrat (outil) | produit | 1 | [[202611151147 Renégocier le contrat à partir des besoins]] |
-| 2026-11-15 | Parcours court « honte et corps » | offre | 2 | [[202611151800 La honte qui se montre par le corps]] |
-| 2026-11-15 | Atelier « mettre à jour nos relations » | offre | 4 | [[202611151801 L'adolescence, une relation à mettre à jour]] |
-| 2026-11-15 | Accompagnement « retour au couple » | offre | 4 | [[202611151803 Le retour vers le partenaire]] |
-| 2026-11-15 | Parcours « rituels du couple » | offre | 4 | [[202611151804 Le rituel du bonjour - soin, angoisse ou contrôle]] |
-| 2026-11-15 | Module « se reconnaître sans se prouver » | offre | 4 | [[202611151805 La gratitude par le besoin nourri]] |
-| 2026-11-15 | Offre « de l'effort-créance à l'ajustement de la boucle » | offre | 1 | [[202611151802 L'effort-créance]] |
-| 2026-11-15 | Vidéos : une par idée analysée (accroches dans chaque note d'idée) | vidéo | tous | [[Analyses]] |
-| 2026-11-15 | Module « oser dépendre » (couples où l'un s'est autonomisé et le lien s'est refroidi) | offre | 4 | [[202611152159 L'indépendance n'est pas l'autosuffisance]] |
-| 2026-11-15 | Exploration : distinguer indépendance sereine et autosuffisance défensive (Kegan 4, attachement évitant, 7 et 6) | exploration | 4 | [[202611152159 L'indépendance n'est pas l'autosuffisance]] |
-| 2026-11-15 | Module « du Sauveur inquiet à la demande claire » (personnes qui donnent beaucoup, se sentent invisibles et finissent par exploser) | offre | 1 | [[202611152222 La peur de perdre fabrique le Sauveur]] |
-| 2026-11-15 | Exploration : la moitié de l'autre dans la boucle du Sauveur inquiet (ce que le partenaire « servi » ne demande pas, et pourquoi) | exploration | 1 | [[202611152222 La peur de perdre fabrique le Sauveur]] |
 | 2026-11-15 | Module « le bon outil pour ton type » (choisir un exercice d'estime de soi selon ce qu'il fait à son armure ; à terme un chapitre d'Éveil 7) | offre | Hors montagne · 4 | [[202611152245 L'estime du 7 suspendue à l'étincelle dans les yeux de l'autre]] |
 | 2026-11-15 | Exploration : cartographier gratitude, journal, objectifs, méditation et affirmations pour le 6 et le 7 (ce que chaque outil exerce, ce qu'il conforte) | exploration | Hors montagne | [[202611152245 L'estime du 7 suspendue à l'étincelle dans les yeux de l'autre]] |
+| 2026-11-26 | Parcours « Renew » : pour les personnes qui flottent après beaucoup de travail sur soi, traverser la zone neutre et construire, par essais et avec témoins, un costume qui correspond à ce qu'elles veulent vivre (module possible du coaching individuel, « commencer par soi ») | offre | Hors montagne · 4 | [[202611262306 Après le lâcher-prise, l'identité se construit plus qu'elle ne se découvre]] · exercices : [[Exercices - traverser le vide et construire le costume d'après]] |
+| 2026-11-27 | Décision de l'atelier : la [[21 - Charte de voix]] (partir de moi, douceur, pas d'injonction) vaut pour toutes les vidéos et tous les textes courts ; les dix-huit scripts de [[Vidéos à faire]] sont en v2, à relire (passages personnels gardés seulement s'ils sont vrais) | décision | Marketing | [[08 - Journal de bord]] |
+| 2026-11-26 | À trancher : fondre [[Videos]], [[instaVideo]] et [[20 - Sujets de shorts]] dans [[Vidéos à faire]] (règle 5 : pas de nouveau fichier de structure sans en retirer un) | décision à prendre | Marketing | [[08 - Journal de bord]] |
+| 2026-11-30 | Module « de libre de… à libre pour… » dans le parcours Renew (la personne qui sort de la conformité, veut partir et refuse les cadres qu'on lui propose : distinguer la direction et la source du geste, descendre du pourquoi vers les besoins, laisser le sens émerger sans le prêter) | offre | Hors montagne · 4 | [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] |
+| 2026-11-30 | Exploration : la posture du coach face à son propre pourquoi (quand le partager, quand il devient une formule externe pour un esprit de stade 3 → 4) et le refus du cadre proposé comme signe d'auto-autorat ou de contre-dépendance | exploration | Hors montagne | [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] |
 
 ## ✅ Terminé
 | Date | Chantier | Résultat |

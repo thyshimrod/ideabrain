@@ -54,6 +54,13 @@ tags:
 - [[202611151147 Renégocier le contrat à partir des besoins]] : la stratégie garde sa forme, le dosage des besoins change
 - [[202611152159 L'indépendance n'est pas l'autosuffisance]] : posséder ses besoins n'est pas les nourrir seul ; le couple reste privilégié pour les besoins relationnels
 - [[202611152222 La peur de perdre fabrique le Sauveur]] : la peur de perdre transforme l'amour en effort non demandé, puis en créance et en débordement
+- [[202611251930 La limite entendue comme un désamour]] : la limite qui change une habitude ou un jeu du couple est entendue comme une remise en cause de l'amour
+- [[202611251938 Le couple ne manque pas de communication, il manque de ce qu'il tait]] : derrière l'injonction de communiquer, le sujet évité et ce que le silence protège (peur du rejet, Sois fort, routine), quand l'un sent un malaise et que l'autre va bien
+- [[202611261838 Dire sa peur sans faire de l'autre son juge]] : « j'ai peur de ton jugement » fait de l'autre un juge ; nommer la figure qu'il représente (parent, autorité, modèle admiré), et chercher côté écoutant ce qui y donne prise
+- [[202611262316 L'agacement me désigne avant de désigner l'autre]] : vouloir changer l'autre est une baguette magique pour sa propre tranquillité ; l'agacement désigne une blessure, un besoin, une part rejetée ou une limite, et le retour à soi précède la demande sans la supprimer
+- [[202611271224 Une identité nouvelle tient par ses témoins, à commencer par le partenaire]] : une identité renouvelée ne tient que reconnue ; le couple vérifie l'ancien soi ou sculpte le nouveau, à condition de distinguer être vu et être approuvé, et de reconnaître l'autre en retour
+- [[202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles]] : quitter les rôles du jeu (Karpman), re-signer les rôles du lien ; celui qui change peut choisir à nouveau son partenaire, autrement
+- [[202611291547 La limite qui sépare devient la limite qui habite]] : dans le passage de Kegan 3 à 4, la limite d'abord sépare (colère, friction répétée), puis habite (tenue sans être imposée, d'où l'on voit les hameçons du groupe) ; la maison mature garde des portes et des fenêtres
 
 ## Mes contenus
 - [[Brojects/Integral Pathways/produits/Couple integral/202601091546 couple integral|Couple intégral]] — pilotage du projet
