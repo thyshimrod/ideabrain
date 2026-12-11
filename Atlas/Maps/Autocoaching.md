@@ -14,6 +14,8 @@ tags:
 > **Map parente :** [[Moi - biographie et introspection]] · **Maps voisines :** [[Exploration Personnelle]] · [[MOA RELEASe]] · [[MOA Renew]] · [[Enneagramme - Intégration et désidentification]] · [[Approches thérapeutiques]]
 
 > [!tip]+ # 🧭 Commencer ici
+> **Ma ligne de conduite : [[Ma ligne de conduite - mon elan|mon élan]]** — ce qui compte pour moi, mes trois territoires d'énergie, mes questions-filtres.
+>
 > **Mon exercice en cours : [[Exercice 01 - Contre-proposer]]**, le seul fichier à ouvrir chaque jour.
 > **Au fil de l'eau :** [[Exercice 02 - Les croyances du Sois fort]] (une croyance quand elle se présente) · yoga yin, 15 min tous les 3 jours environ.
 >
@@ -34,6 +36,7 @@ tags:
 ### Mes exercices à remplir
 - [[Exercice 01 - Contre-proposer]] — **en cours**
 - [[Exercice 02 - Les croyances du Sois fort]] — au fil de l'eau, issu de la séance psy du 2026-11-09
+- [[Exercice 03 - Atelier créatif (habiter ma vision)]] — 15 min pour ressentir ma vision dans le corps (proposé par Regina le 2026-12-01)
 - Pour le prochain : [[Template, Exercice d'observation]] (à copier, un seul exercice à la fois)
 
 > ```dataview

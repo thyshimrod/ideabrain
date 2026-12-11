@@ -98,6 +98,8 @@ tags:
 ##### L'estime du 7 suspendue à l'étincelle → [[202611152245 L'estime du 7 suspendue à l'étincelle dans les yeux de l'autre]]
 ##### ✨ Après le lâcher-prise, l'identité se construit → [[202611262306 Après le lâcher-prise, l'identité se construit plus qu'elle ne se découvre]]
 ##### ✨ Un rôle choisi n'est pas un masque → [[202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles]]
+##### ✨ Ce n'est pas vers qui l'on agit, c'est d'où l'on agit → [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]]
+##### ✨ Ce n'est pas la force qui ment, c'est ce qu'elle exclut → [[202612030947 Ce n'est pas la force qui ment, c'est ce qu'elle exclut]]
 #### 🌈 À explorer : gratitude, journal, objectifs, méditation, affirmations, pour le 6 et le 7
 
 ### Holon de rencontre : le couple → [[Couple intégral]]
@@ -121,12 +123,12 @@ tags:
 ###### 🌱 Prochain : l'article d'introduction du camp, à partir d'un symptôme vécu
 ###### 🌈 Des articles « protocole » : quoi faire cette semaine, situation par situation
 ###### Saison 1 · Le contrat invisible du couple, 13 articles
-####### « Tu as changé » : la plainte d'un contrat que personne n'a signé
+####### 🌱 « Tu as changé » : la plainte d'un contrat que personne n'a signé
 ####### Après tout ce que j'ai fait pour toi
 ####### Votre couple n'a pas besoin de recul. Il a besoin qu'on lui en prête
 ####### Le contrat se retrouve par la blessure
 ####### Votre rituel n'est pas mort. Il nourrit juste le mauvais besoin
-####### On n'écrit le contrat du couple qu'au moment du divorce
+####### 🌱 On n'écrit le contrat du couple qu'au moment du divorce
 ####### Pas adultes ? Trois façons de ne pas l'être en pleine dispute
 ####### Tout demander au couple, ou rien
 ####### Le besoin ne disparaît pas. C'est la recette qui change

@@ -64,6 +64,7 @@ Propositions qui ne concernent pas le couple (Éveil 7, hors montagne, marketing
 | 2026-11-26 | À trancher : fondre [[Videos]], [[instaVideo]] et [[20 - Sujets de shorts]] dans [[Vidéos à faire]] (règle 5 : pas de nouveau fichier de structure sans en retirer un) | décision à prendre | Marketing | [[08 - Journal de bord]] |
 | 2026-11-30 | Module « de libre de… à libre pour… » dans le parcours Renew (la personne qui sort de la conformité, veut partir et refuse les cadres qu'on lui propose : distinguer la direction et la source du geste, descendre du pourquoi vers les besoins, laisser le sens émerger sans le prêter) | offre | Hors montagne · 4 | [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] |
 | 2026-11-30 | Exploration : la posture du coach face à son propre pourquoi (quand le partager, quand il devient une formule externe pour un esprit de stade 3 → 4) et le refus du cadre proposé comme signe d'auto-autorat ou de contre-dépendance | exploration | Hors montagne | [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] |
+| 2026-12-01 | Décision de l'atelier : les articles sont publiés sur les deux Substack, français et anglais (version anglaise adaptée plutôt que traduite) ; portes d'entrée : shorts, carrousel, version longue en vidéo. Touche les questions « Que devient Substack ? » et « Quelle langue pour la rencontre ? » de [[06 - Questions ouvertes]] | décision | Substack | [[08 - Journal de bord]] |
 
 ## ✅ Terminé
 | Date | Chantier | Résultat |

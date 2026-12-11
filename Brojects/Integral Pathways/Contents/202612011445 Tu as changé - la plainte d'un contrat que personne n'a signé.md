@@ -1,13 +1,14 @@
 ---
 type: article
-statut: brouillon
+statut: publie
 projet: integral-pathways
 serie: le-contrat-invisible-du-couple
 oeuvre: "« Tu as changé » : la plainte d'un contrat que personne n'a signé"
 langue: fr
-version: travail
-publie: false
-reference: false
+plateforme: substack-fr
+version: finale
+publie: true
+reference: true
 date: 2026-12-01
 up:
   - "[[Articles à écrire]]"

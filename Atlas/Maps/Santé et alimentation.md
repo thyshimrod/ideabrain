@@ -8,9 +8,10 @@ tags:
 ---
 > [!Map]+ # Santé et alimentation
 > Mon alimentation cétogène (recettes, suivi), mes recherches santé (lymphe, œdème, compléments) et le travail sur le poids, côté corps comme côté psyché.
-> **Sous-maps :** — · **Maps voisines :** [[Atlas/Maps/Hypnose|Hypnose]] · [[Blessures de l'âme]] · [[Pratique de vie intégrale]] · [[Moi - biographie et introspection]]
+> **Sous-maps :** [[Recettes keto]] · **Maps voisines :** [[Atlas/Maps/Hypnose|Hypnose]] · [[Blessures de l'âme]] · [[Pratique de vie intégrale]] · [[Moi - biographie et introspection]]
 
 ## Recettes keto
+- **→ [[Recettes keto]]** : 20 plats principaux de saison classés par légume
 - [[Buns céto|Buns céto]]
 - [[pain burger keto|Pain burger keto]]
 - [[recette cookie|Cookies keto]] — farine d'amande et ghee

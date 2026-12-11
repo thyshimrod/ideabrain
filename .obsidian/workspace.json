@@ -340,7 +340,7 @@
             }
           },
           {
-            "id": "0385b1460b59c4bc",
+            "id": "31f9665926699192",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -348,61 +348,13 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "Autocoaching",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Autocoaching.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Autocoaching\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":0},\"to\":{\"line\":11,\"ch\":0}},\"scroll\":11.350127060803647}"
-                },
-                {
-                  "title": "Sexothérapie 1-3",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/sexotherapie/Sexothérapie 1-3.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Sexothérapie 1-3\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Sexothérapie 1-2",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/sexotherapie/Sexothérapie 1-2.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Sexothérapie 1-2\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Sexothérapie 1-1",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/sexotherapie/Sexothérapie 1-1.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Sexothérapie 1-1\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Exercice 01 - Contre-proposer",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Efforts/Explorations personnelles/Exercices/Exercice 01 - Contre-proposer.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Exercice 01 - Contre-proposer\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":83,\"ch\":297},\"to\":{\"line\":83,\"ch\":297}},\"scroll\":70.10000244776408}"
-                },
-                {
-                  "title": "202611131908 human design 4 - synthese de travail et pistes d'evolution",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/bio/202611131908 human design 4 - synthese de travail et pistes d'evolution.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611131908 human design 4 - synthese de travail et pistes d'evolution\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":23,\"ch\":40},\"to\":{\"line\":23,\"ch\":40}},\"scroll\":11.159375508626303}"
-                },
-                {
-                  "title": "Exercice 02 - Les croyances du Sois fort",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Efforts/Explorations personnelles/Exercices/Exercice 02 - Les croyances du Sois fort.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Exercice 02 - Les croyances du Sois fort\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":39,\"ch\":300},\"to\":{\"line\":39,\"ch\":300}},\"scroll\":60.53802490234375}"
-                },
-                {
-                  "title": "Autocoaching",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Autocoaching.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Autocoaching\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":0},\"to\":{\"line\":11,\"ch\":0}},\"scroll\":12.520833333333334}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Efforts/Explorations personnelles/Exercices/Exercice 02 - Les croyances du Sois fort.md",
+                "file": "Efforts/Feuille de route Couple intégral.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -417,7 +369,40 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Exercice 02 - Les croyances du Sois fort"
+              "title": "Feuille de route Couple intégral"
+            }
+          },
+          {
+            "id": "b094422d660b5540",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Brojects/Integral Pathways/vision.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "vision"
             }
           },
           {
@@ -429,6 +414,36 @@
                 {
                   "state": "{}",
                   "eState": "{}"
+                },
+                {
+                  "title": "202401012116 Loi de l'attraction",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/BooksNotes/202401012116 Loi de l'attraction.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202401012116 Loi de l'attraction\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":0},\"to\":{\"line\":11,\"ch\":0}},\"scroll\":57.50303819444444}"
+                },
+                {
+                  "title": "202507112258 NL 1",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/BooksNotes/202507112258 NL 1.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202507112258 NL 1\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "202507112258 NL 24",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/BooksNotes/202507112258 NL 24.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202507112258 NL 24\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":10.104166666666666}"
+                },
+                {
+                  "title": "Recettes keto",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Recettes keto.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Recettes keto\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}},\"scroll\":52.89484621778886}"
+                },
+                {
+                  "title": "202611262305 Le costume d'après - analyse",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262305 Le costume d'après - analyse\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":36,\"ch\":0},\"to\":{\"line\":36,\"ch\":0}}}"
                 },
                 {
                   "title": "202611262306 Après le lâcher-prise, l'identité se construit plus qu'elle ne se découvre",
@@ -465,8 +480,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md",
-                "mode": "source",
+                "file": "Efforts/Explorations personnelles/Exercices/Atelier creatif - script audio.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -480,7 +495,106 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "202611262305 Le costume d'après - analyse"
+              "title": "Atelier creatif - script audio"
+            }
+          },
+          {
+            "id": "88f0a2f1bc4ee68b",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "Recettes keto",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Recettes keto.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Recettes keto\"}",
+                  "eState": "{\"scroll\":51.857142857142854}"
+                },
+                {
+                  "title": "202612091410 Les trois auteurs - notes substack",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Brojects/Integral Pathways/Contents/202612091410 Les trois auteurs - notes substack.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612091410 Les trois auteurs - notes substack\"}",
+                  "eState": "{\"scroll\":17.363636363636363}"
+                },
+                {
+                  "title": "202612091410 The three hidden authors of your relationship en",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Brojects/Integral Pathways/Contents/202612091410 The three hidden authors of your relationship en.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612091410 The three hidden authors of your relationship en\"}",
+                  "eState": "{\"scroll\":88.70588235294117}"
+                },
+                {
+                  "title": "202612091410 Les trois auteurs cachés de ton couple",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Brojects/Integral Pathways/Contents/202612091410 Les trois auteurs cachés de ton couple.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612091410 Les trois auteurs cachés de ton couple\"}",
+                  "eState": "{\"scroll\":93}"
+                },
+                {
+                  "title": "202612091410 Les trois auteurs - notes substack",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Brojects/Integral Pathways/Contents/202612091410 Les trois auteurs - notes substack.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612091410 Les trois auteurs - notes substack\"}",
+                  "eState": "{\"scroll\":2.9354207436399213}"
+                },
+                {
+                  "title": "202612091410 Les trois auteurs cachés de ton couple",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Brojects/Integral Pathways/Contents/202612091410 Les trois auteurs cachés de ton couple.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612091410 Les trois auteurs cachés de ton couple\"}",
+                  "eState": "{\"scroll\":89}"
+                },
+                {
+                  "title": "Articles à écrire",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Articles à écrire.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Articles à écrire\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":13,\"ch\":0},\"to\":{\"line\":13,\"ch\":0}},\"scroll\":42.10850653966992}"
+                },
+                {
+                  "title": "Soupe brocoli cheddar et lardons",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/recette/Soupe brocoli cheddar et lardons.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Soupe brocoli cheddar et lardons\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}},\"scroll\":21.94718180706688}"
+                },
+                {
+                  "title": "Recettes keto",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Recettes keto.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Recettes keto\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}},\"scroll\":20.003239740820735}"
+                },
+                {
+                  "title": "202612101530 La recette et l'adresse - analyse",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202612101530 La recette et l'adresse - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612101530 La recette et l'adresse - analyse\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":35,\"ch\":0},\"to\":{\"line\":35,\"ch\":0}},\"scroll\":104.8171238570241}"
+                },
+                {
+                  "title": "202612101520 difficultés à coacher couple type, sd",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202612101520 difficultés à coacher couple type, sd.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612101520 difficultés à coacher couple type, sd\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":0},\"to\":{\"line\":15,\"ch\":0}}}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Atlas/Notes/recette/Gratin dauphinois de navets.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Gratin dauphinois de navets"
             }
           },
           {
@@ -494,186 +608,39 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "202611271220 Une identité tient parce que d'autres la reconnaissent",
+                  "title": "Hypnose 109 - module 16 - accordage",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271220 Une identité tient parce que d'autres la reconnaissent.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271220 Une identité tient parce que d'autres la reconnaissent\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":7,\"ch\":0},\"to\":{\"line\":7,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "202611262305 Le costume d'après - analyse"
-            }
-          },
-          {
-            "id": "9aebc9848157fec2",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 109 - module 16 - accordage.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 109 - module 16 - accordage\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":53,\"ch\":240},\"to\":{\"line\":53,\"ch\":240}},\"scroll\":47.347302472357725}"
+                },
                 {
-                  "state": "{}",
-                  "eState": "{}"
+                  "title": "Hypnose 135 - module 18 - démarches",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 135 - module 18 - démarches.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 135 - module 18 - démarches\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":35,\"ch\":180},\"to\":{\"line\":35,\"ch\":180}},\"scroll\":31.187499701976776}"
+                },
+                {
+                  "title": "Hypnose 109 - module 16 - accordage",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 109 - module 16 - accordage.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 109 - module 16 - accordage\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":53,\"ch\":240},\"to\":{\"line\":53,\"ch\":240}},\"scroll\":47.347302472357725}"
+                },
+                {
+                  "title": "exam hypnose",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/exam hypnose.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"exam hypnose\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":224,\"ch\":12},\"to\":{\"line\":224,\"ch\":12}},\"scroll\":208.90208657582602}"
                 },
                 {
                   "title": "202611262305 Le costume d'après - analyse",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262305 Le costume d'après - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":36,\"ch\":0},\"to\":{\"line\":36,\"ch\":0}},\"scroll\":187.75034176349965}"
-                },
-                {
-                  "title": "202611262253 exercice who I am",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611262253 exercice who I am.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262253 exercice who I am\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":0},\"to\":{\"line\":15,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Protocole 01 - Première séance complète (induction progressive)",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/claude/Protocole 01 - Première séance complète (induction progressive).md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Protocole 01 - Première séance complète (induction progressive)\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":287,\"ch\":9},\"to\":{\"line\":287,\"ch\":9}},\"scroll\":290.6122997921506}"
-                },
-                {
-                  "title": "202611291545 La maison qu'on n'a plus à défendre - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611291545 La maison qu'on n'a plus à défendre - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611291545 La maison qu'on n'a plus à défendre - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":37,\"ch\":0},\"to\":{\"line\":37,\"ch\":0}},\"scroll\":37}"
-                },
-                {
-                  "title": "202611291547 La limite qui sépare devient la limite qui habite",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/Ideas/202611291547 La limite qui sépare devient la limite qui habite.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611291547 La limite qui sépare devient la limite qui habite\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":20,\"ch\":0},\"to\":{\"line\":20,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "202611291531 poser des limiets",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611291531 poser des limiets.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611291531 poser des limiets\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":24,\"ch\":369},\"to\":{\"line\":24,\"ch\":369}},\"scroll\":0}"
-                },
-                {
-                  "title": "Protocole 02 - Se mettre en mouvement (freins au sport)",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/claude/Protocole 02 - Se mettre en mouvement (freins au sport).md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Protocole 02 - Se mettre en mouvement (freins au sport)\"}",
-                  "eState": "{\"scroll\":316.25}"
-                },
-                {
-                  "title": "Exercices - traverser le vide et construire le costume d'après",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Brojects/Integral Pathways/produits/Exercices - traverser le vide et construire le costume d'après.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Exercices - traverser le vide et construire le costume d'après\"}",
-                  "eState": "{\"scroll\":0}"
-                },
-                {
-                  "title": "202611262305 Le costume d'après - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262305 Le costume d'après - analyse\"}",
-                  "eState": "{\"scroll\":77.13265306122449}"
-                },
-                {
-                  "title": "202611271220 Une identité tient parce que d'autres la reconnaissent",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271220 Une identité tient parce que d'autres la reconnaissent.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271220 Une identité tient parce que d'autres la reconnaissent\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "202611262253 exercice who I am",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611262253 exercice who I am.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262253 exercice who I am\"}",
-                  "eState": "{\"scroll\":1.4012219959266803}"
-                },
-                {
-                  "title": "Ce que tu traverses - le costume d'après",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/Ce que tu traverses - le costume d'après.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Ce que tu traverses - le costume d'après\"}",
-                  "eState": "{\"scroll\":0}"
-                },
-                {
-                  "title": "Protocole 01 - Première séance complète (induction progressive)",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/claude/Protocole 01 - Première séance complète (induction progressive).md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Protocole 01 - Première séance complète (induction progressive)\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":325,\"ch\":0},\"to\":{\"line\":325,\"ch\":0}},\"scroll\":306.2135416666667}"
-                },
-                {
-                  "title": "202611271753 Le rôle qu'on re-signe - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611271753 Le rôle qu'on re-signe - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271753 Le rôle qu'on re-signe - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":35,\"ch\":0},\"to\":{\"line\":35,\"ch\":0}},\"scroll\":33.979166666666664}"
-                },
-                {
-                  "title": "202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/Ideas/202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":20,\"ch\":0},\"to\":{\"line\":20,\"ch\":0}},\"scroll\":52.639322916666664}"
-                },
-                {
-                  "title": "202611271222 les roles ne sont pas de mensonges",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271222 les roles ne sont pas de mensonges.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271222 les roles ne sont pas de mensonges\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":17,\"ch\":0},\"to\":{\"line\":17,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "202611271223 Les témoins du costume - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611271223 Les témoins du costume - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271223 Les témoins du costume - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":35,\"ch\":0},\"to\":{\"line\":35,\"ch\":0}},\"scroll\":172.27436974789916}"
+                  "eState": "{\"cursor\":{\"from\":{\"line\":171,\"ch\":229},\"to\":{\"line\":171,\"ch\":2}},\"scroll\":165.6484375}"
                 },
                 {
                   "title": "202611271220 Une identité tient parce que d'autres la reconnaissent",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271220 Une identité tient parce que d'autres la reconnaissent.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271220 Une identité tient parce que d'autres la reconnaissent\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "202611271224 Une identité nouvelle tient par ses témoins, à commencer par le partenaire",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/Ideas/202611271224 Une identité nouvelle tient par ses témoins, à commencer par le partenaire.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271224 Une identité nouvelle tient par ses témoins, à commencer par le partenaire\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":20,\"ch\":0},\"to\":{\"line\":20,\"ch\":0}},\"scroll\":56.17803970223325}"
-                },
-                {
-                  "title": "202611271220 Une identité tient parce que d'autres la reconnaissent",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271220 Une identité tient parce que d'autres la reconnaissent.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271220 Une identité tient parce que d'autres la reconnaissent\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}}}"
-                },
-                {
-                  "title": "202611271222 les roles ne sont pas de mensonges",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271222 les roles ne sont pas de mensonges.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271222 les roles ne sont pas de mensonges\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":7,\"ch\":0},\"to\":{\"line\":7,\"ch\":0}}}"
-                },
-                {
-                  "title": "202611271220 Une identité tient parce que d'autres la reconnaissent",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271220 Une identité tient parce que d'autres la reconnaissent.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271220 Une identité tient parce que d'autres la reconnaissent\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "202611262305 Le costume d'après - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262305 Le costume d'après - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":36,\"ch\":0},\"to\":{\"line\":36,\"ch\":0}}}"
-                },
-                {
-                  "title": "202611271222 les roles ne sont pas de mensonges",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611271222 les roles ne sont pas de mensonges.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611271222 les roles ne sont pas de mensonges\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":7,\"ch\":0},\"to\":{\"line\":7,\"ch\":0}}}"
                 }
               ]
@@ -681,7 +648,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Brojects/Integral Pathways/produits/Exercices - traverser le vide et construire le costume d'après.md",
+                "file": "Atlas/formation/hypnose/Hypnose 81 - SCRIPT POUR TRAITER LES PROBLÈMES DE POIDS.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -696,188 +663,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Exercices - traverser le vide et construire le costume d'après"
-            }
-          },
-          {
-            "id": "07d56011a09bb111",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Articles à écrire",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Articles à écrire.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Articles à écrire\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":13,\"ch\":0},\"to\":{\"line\":13,\"ch\":0}},\"scroll\":41.81705414215917}"
-                },
-                {
-                  "title": "202401012116 Loi de l'attraction",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/BooksNotes/202401012116 Loi de l'attraction.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202401012116 Loi de l'attraction\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":112,\"ch\":484},\"to\":{\"line\":112,\"ch\":484}},\"scroll\":64.17038658687046}"
-                },
-                {
-                  "title": "202612030956 fort et 7",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202612030956 fort et 7.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612030956 fort et 7\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":22,\"ch\":112},\"to\":{\"line\":19,\"ch\":0}},\"scroll\":10.559999807257402}"
-                },
-                {
-                  "title": "202611291545 La maison qu'on n'a plus à défendre - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611291545 La maison qu'on n'a plus à défendre - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611291545 La maison qu'on n'a plus à défendre - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":37,\"ch\":0},\"to\":{\"line\":37,\"ch\":0}},\"scroll\":103.44444748880152}"
-                },
-                {
-                  "title": "202611291531 poser des limiets",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611291531 poser des limiets.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611291531 poser des limiets\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "202612030946 Le fort qui se croit menteur - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202612030946 Le fort qui se croit menteur - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612030946 Le fort qui se croit menteur - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":38,\"ch\":0},\"to\":{\"line\":38,\"ch\":0}},\"scroll\":101.52688254024378}"
-                },
-                {
-                  "title": "202612030956 fort et 7",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202612030956 fort et 7.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202612030956 fort et 7\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":17,\"ch\":56},\"to\":{\"line\":17,\"ch\":56}},\"scroll\":0}"
-                },
-                {
-                  "title": "202611262315 La baguette magique de la tranquillité - analyse",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/Analyses/202611262315 La baguette magique de la tranquillité - analyse.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262315 La baguette magique de la tranquillité - analyse\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":64,\"ch\":40},\"to\":{\"line\":64,\"ch\":40}},\"scroll\":149.8898162841797}"
-                },
-                {
-                  "title": "202611261841 changer l'autre car il nous enerve",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611261841 changer l'autre car il nous enerve.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611261841 changer l'autre car il nous enerve\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}}}"
-                },
-                {
-                  "title": "202611262253 exercice who I am",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Analyse/202611262253 exercice who I am.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"202611262253 exercice who I am\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":0},\"to\":{\"line\":15,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Hypnose 100 - module 14 - le modele de milton",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 100 - module 14 - le modele de milton.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 100 - module 14 - le modele de milton\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 99 - module14 - comment hypnose erickson",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 99 - module14 - comment hypnose erickson.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 99 - module14 - comment hypnose erickson\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 98 - module 14 - hypnose ericksonnienne",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 98 - module 14 - hypnose ericksonnienne.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 98 - module 14 - hypnose ericksonnienne\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 97 - module 14 - les statues - script",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 97 - module 14 - les statues - script.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 97 - module 14 - les statues - script\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 96 - module 14 - les statues",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 96 - module 14 - les statues.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 96 - module 14 - les statues\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Buns céto",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Notes/recette/Buns céto.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Buns céto\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":14,\"ch\":0},\"to\":{\"line\":14,\"ch\":0}},\"scroll\":75.04166730244954}"
-                },
-                {
-                  "title": "Hypnose 95 - module 14 - reification par le dessin",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 95 - module 14 - reification par le dessin.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 95 - module 14 - reification par le dessin\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 94 - module 14 - les douleurs corporelles",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 94 - module 14 - les douleurs corporelles.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 94 - module 14 - les douleurs corporelles\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 93 - module 14 - reification geometrique",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 93 - module 14 - reification geometrique.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 93 - module 14 - reification geometrique\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Moi - biographie et introspection",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Moi - biographie et introspection.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Moi - biographie et introspection\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":50},\"to\":{\"line\":15,\"ch\":50}},\"scroll\":10.63501417920433}"
-                },
-                {
-                  "title": "Hypnose 91 - module 14 - LES TECHNIQUES DE RÉIFICATION EN HYPNOSE CONVERSATIONNELLE",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 91 - module 14 - LES TECHNIQUES DE RÉIFICATION EN HYPNOSE CONVERSATIONNELLE.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 91 - module 14 - LES TECHNIQUES DE RÉIFICATION EN HYPNOSE CONVERSATIONNELLE\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":15,\"ch\":0},\"to\":{\"line\":15,\"ch\":0}}}"
-                },
-                {
-                  "title": "Hypnose 90 - module 14 - hypnose conversationnel",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/formation/hypnose/Hypnose 90 - module 14 - hypnose conversationnel.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Hypnose 90 - module 14 - hypnose conversationnel\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":0},\"to\":{\"line\":10,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Vidéos à faire",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Vidéos à faire.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Vidéos à faire\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":16,\"ch\":0},\"to\":{\"line\":16,\"ch\":0}},\"scroll\":81.44704861111111}"
-                },
-                {
-                  "title": "Vidéos à faire - v1 2026-11-26",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Maps/Vidéos à faire - v1 2026-11-26.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Vidéos à faire - v1 2026-11-26\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":0},\"to\":{\"line\":11,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Brojects/Integral Pathways/Contents/202612031547 On n'écrit le contrat du couple qu'au moment du divorce.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "202612031547 On n'écrit le contrat du couple qu'au moment du divorce"
+              "title": "Hypnose 81 - SCRIPT POUR TRAITER LES PROBLÈMES DE POIDS"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -1003,7 +793,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "manifestatio",
+                "query": "script",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -1082,7 +872,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Brojects/Integral Pathways/Contents/202612031547 On n'écrit le contrat du couple qu'au moment du divorce.md",
+                "file": "Atlas/Notes/recette/Gratin dauphinois de navets.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -1148,45 +938,45 @@
       "hi-note:HiNote": false
     }
   },
-  "active": "07d56011a09bb111",
+  "active": "88f0a2f1bc4ee68b",
   "lastOpenFiles": [
+    "Brojects/Integral Pathways/Contents/202612111505 Après tout ce que j'ai fait pour toi.md",
+    "Atlas/Maps/Recettes keto.md",
+    "Brojects/Integral Pathways/Contents/202612091410 Les trois auteurs - notes substack.md",
+    "Brojects/Integral Pathways/Contents/202612091410 The three hidden authors of your relationship en.md",
+    "Brojects/Integral Pathways/Contents/202612091410 Les trois auteurs cachés de ton couple.md",
     "Atlas/Maps/Articles à écrire.md",
-    "Brojects/Integral Pathways/Contents/202612031547 On n'écrit le contrat du couple qu'au moment du divorce.md",
+    "Atlas/Notes/recette/Soupe brocoli cheddar et lardons.md",
+    "Atlas/Notes/recette/Gratin dauphinois de navets.md",
+    "Atlas/Analyse/Analyses/202612101530 La recette et l'adresse - analyse.md",
+    "Atlas/Analyse/202612101520 difficultés à coacher couple type, sd.md",
+    "Atlas/Notes/Ideas/202612101531 Un conseil de couple sans adresse devient une injonction.md",
+    "Audio/whipscribe-2026-12-10T14-23-59.webm",
+    "Efforts/Explorations personnelles/Exercices/Atelier creatif - script audio.md",
+    "Atlas/Special/record/autohypnose atelier creatif pascal.mp3",
+    "Atlas/Special/record",
+    "Atlas/Special/Nouveau dossier",
     "Atlas/Notes/BooksNotes/202401012116 Loi de l'attraction.md",
-    "Atlas/Analyse/202612030956 fort et 7.md",
-    "Atlas/Analyse/Analyses/202611291545 La maison qu'on n'a plus à défendre - analyse.md",
-    "Atlas/Analyse/202611291531 poser des limiets.md",
-    "Atlas/Analyse/Analyses/202612030946 Le fort qui se croit menteur - analyse.md",
-    "Atlas/Analyse/Analyses/202611262315 La baguette magique de la tranquillité - analyse.md",
-    "Atlas/Analyse/202611261841 changer l'autre car il nous enerve.md",
-    "Atlas/Analyse/202611262253 exercice who I am.md",
-    "Atlas/Notes/Ideas/202611262306 Après le lâcher-prise, l'identité se construit plus qu'elle ne se découvre.md",
-    "Atlas/formation/hypnose/Hypnose 100 - module 14 - le modele de milton.md",
-    "Atlas/Maps/Spirale Dynamique.md",
-    "Atlas/Maps/Enneagramme.md",
-    "Atlas/Notes/Ideas/202404291125 Enneagramme - exercice de panel.md",
-    "Atlas/Maps/CNV.md",
-    "Calendar/Logs/Thoughts logs.md",
-    "Calendar/Logs/Psy Log.md",
-    "Atlas/Notes/Ideas/202007302255 Les professionnels de la destruction de relation.md",
-    "Atlas/formation/hypnose/Hypnose 130 - module 17 - script de vehicule analytique.md",
-    "Atlas/Notes/Ideas/202612030947 Ce n'est pas la force qui ment, c'est ce qu'elle exclut.md",
-    "Atlas/formation/hypnose/Hypnose 128 - module 17 - questionnaire de l'objectif.md",
-    "Atlas/formation/hypnose/Hypnose 129 - module 17 - preparez votre session.md",
-    "Atlas/formation/hypnose/Hypnose 127 - module 17 - réunir les informations.md",
-    "Atlas/formation/hypnose/Hypnose 126 - module 16 - a retenir.md",
-    "Atlas/formation/hypnose/Hypnose 125 - module 16 - approche utilisationnelle.md",
-    "Brojects/Integral Pathways/produits/Couple integral/Camp 1/livre 2/en",
-    "Audio/whipscribe-2026-12-01T16-35-38.webm",
-    "Atlas/formation/hypnose/claude",
-    "Efforts/Pilotage/Revues",
-    "Efforts/Pilotage/_tisserand",
-    "Efforts/Pilotage",
-    "Atlas/formation/sexotherapie",
+    "Atlas/Maps/Integral.md",
+    "Atlas/Maps/Pratique de vie intégrale.md",
+    "Atlas/Notes/Ideas/202512081132 perdre sa graisse abdominal en integral.md",
+    "Atlas/Notes/BooksNotes/202507112258 NL 1.md",
+    "Atlas/Notes/BooksNotes/202507112258 NL 24.md",
+    "Efforts/Explorations personnelles/Exercices/Exercice 03 - Atelier créatif (habiter ma vision).md",
+    "Efforts/Explorations personnelles/Ma ligne de conduite - mon elan.md",
+    "Atlas/Notes/recette/Cuisses de canard braisées aux navets.md",
+    "Atlas/Analyse/Analyses/202611262305 Le costume d'après - analyse.md",
+    "Atlas/Notes/recette/Filet mignon à la moutarde et endives braisées.md",
+    "Atlas/Notes/recette/Gratin de poulet aux brocolis et cheddar.md",
+    "Atlas/Notes/recette/Endives au jambon sauce Mornay keto.md",
+    "Atlas/Notes/recette/Bœuf sauté aux brocolis et gingembre.md",
+    "Audio/whipscribe-2026-12-08T21-14-26.webm",
+    "Atlas/Utilities/sources/Coach en relations amoureuses - Certification IPHM.pdf",
+    "Atlas/Utilities/sources/Hypnose - Certification IPHM Pascal OGIL.pdf",
+    "Atlas/Utilities/Images/Hypnose I Examen final.pdf",
+    "Brojects/Integral Pathways/produits/Couple integral/Camp 1/livre 2/livre 2 fr a5 - police 11 - en.sla.2323",
+    "Brojects/Integral Pathways/produits/Couple integral/Camp 1/livre 2/livre 2 fr a5 - police 11 - en_autosave_06_12_2026_22_56.sla",
     "Brojects/Integral Pathways/freshstart/Montagne et mycélium.canvas",
-    "Brojects/Integral Pathways/produits/Couple integral/Camp 1/livre 2/livre 2 fr a5 - police 11.sla.1500",
-    "Brojects/Integral Pathways/produits/Couple integral/Camp 1/livre 2/livre 2 fr a5 - police 11.sla.1489",
-    "Brojects/Integral Pathways/produits/Couple integral/Camp 1/livre 2/livre 2 fr a5 - police 11_autosave_17_11_2026_21_38.sla",
     "Brojects/Integral Pathways/freshstart/site/github-pages/assets/livre-dispersion-joie-ancree.jpg",
     "Brojects/Integral Pathways/freshstart/site/github-pages/assets/livre-remise-en-jeu.jpg",
     "Brojects/Integral Pathways/freshstart/site/github-pages/assets/livre-hors-jeu.jpg",

@@ -1,5 +1,23 @@
+/* Mode lecture : les marges ne posent pas de problème */
+.markdown-reading-view .markdown-preview-section :is(h1,h2,h3,h4,h5,h6) {
+    line-height: 1em !important;
+    margin: 2px 0px 2px 0px !important;
+    padding: 1px 0px 2px 0px !important;
+}
+
+/* Éditeur (Live Preview / source) : CodeMirror ne mesure pas les marges des lignes,
+   ce qui décale les clics et la flèche bas après chaque titre.
+   On remplace donc la marge par du padding (même rendu visuel). */
+.mod-cm6 .cm-editor .HyperMD-header {
+    line-height: 1em !important;
+    margin: 0 !important;
+    padding: 3px 0px 4px 0px !important;
+}
+
+/* Ancienne version (avant le 2026-12-10) :
 .mod-cm6 .cm-editor .HyperMD-header, .markdown-reading-view .markdown-preview-section :is(h1,h2,h3,h4,h5,h6) {
     line-height: 1em !important;
     margin: 2px 0px 2px 0px !important;
     padding: 1px 0px 2px 0px !important;
 }
+*/

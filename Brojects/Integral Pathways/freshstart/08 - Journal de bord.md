@@ -12,9 +12,21 @@ tags:
 
 Une entrée par session de travail : ce qui a bougé, ce qui a été décidé, ce qui reste ouvert. La plus récente en haut.
 
+## 2026-12-11 · Trois articles publiés
+
+Les articles 1, 6 et 10 de la saison 1 sont publiés sur les deux Substack, français et anglais. Propriétés passées en `version: finale`, `publie: true` (`plateforme: substack-fr` ou `substack-en`) pour qu'ils apparaissent dans [[Publications]] ; statut « publié » dans [[Articles à écrire]]. Tags conseillés : le tag de série (« Le contrat invisible du couple » / « The Invisible Contract »), Couple / Relationships, et un tag de thème par article.
+Suite : l'article 2, « Après tout ce que j'ai fait pour toi », annoncé à la fin de l'article 10.
+Fait le même jour : [[202612111505 Après tout ce que j'ai fait pour toi]] en brouillon (environ 1 200 mots) : la scène de celui qui a tout lu et tout essayé ; « plus de la même chose » (Watzlawick), boucle simple et boucle double (Argyris), contrats cachés (Glover), l'effort qui protège la valeur de soi (Covington). Annonce l'article 11.
+
+## 2026-12-09 · Article 10 de la saison 1 en brouillon
+
+Troisième article de la série, annoncé à la fin de l'article 6 : [[202612091410 Les trois auteurs cachés de ton couple]] (environ 1 300 mots). Une seule scène porte les trois auteurs (Noël chez ses parents à lui, « comme d'habitude ? ») ; les deux partenaires ont leur part et leur loyauté ; éthos : Boszormenyi-Nagy, Fanita English, Carter et McGoldrick. Rangé Camp 3 dans la map, il peut servir d'article d'introduction de ce camp. Annonce en fin d'article : l'article 2, « Après tout ce que j'ai fait pour toi ». Ordre de la série : 1, 6, 10, 2.
+Fait aussi : article 6 en v5 (relectures critiques successives), traduction anglaise et notes Substack refaites sur la v5.
+
 ## 2026-12-03 · Article 6 de la saison 1 en brouillon
 
 Suite de l'article 1, choisie parce qu'elle était annoncée à sa fin et qu'elle répond au premier commentaire reçu (« faut-il parler du contrat en début de relation ? ») : [[202612031547 On n'écrit le contrat du couple qu'au moment du divorce]] (environ 1 000 mots). Ouverture sur la question de la lectrice ; annonce de l'article 10 (les trois auteurs) en fin de texte. Statut « brouillon » dans [[Articles à écrire]]. Ordre de la série proposé : 1, 6, 10.
+**06/12, v2 puis v3.** Pascal trouve la v1 courte, sans éthos et simpliste : v2 très référencée (environ 1 950 mots). Relecture critique : on y sent l'IA (défilé de références, symétries, juste milieu), trois articles en un, et l'article sort du Camp 1. La v3 (environ 1 500 mots) recentre sur la question du camp : une scène de boucle (le vendredi soir), le jeu psychologique comme manière de faire respecter une clause non dite, la parole comme sortie du jeu, y compris quand on commence seul ; éthos par *Hors Jeu* et *Remise en jeu*. Le conflit de niveaux devient l'article 26 de la saison 1. Traduction anglaise et notes Substack à refaire.
 
 ## 2026-12-01 · Article 1 de la saison 1 en brouillon
 

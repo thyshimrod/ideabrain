@@ -132,3 +132,39 @@ Les cocher au fil des semaines, et noter dans le journal ce qui se passe.
 - **Lien** : « ramener ma fraise » pour être utile et admiré = la croyance n°1 de l'exercice 02.
 - **Vigilance** : ne pas m'effacer. Le Yin n'est pas la soumission ; on cherche un équilibre où chacun compte.
 - **Suite** : je continue l'exercice 01 avec un nouveau centre d'attention, l'équilibre (silence choisi ou effacement ? « mon avis, pas la vérité » ; présent ou porter ?). Le tableau ne marche pas : passage à une note vocale hebdomadaire transcrite.
+
+### 2026-12-08 : Thoughts log du jour et séance psy du 1er décembre
+
+Sources : [[Thoughts logs]] (2026-12-08) et [[Psy Log]] (2026-12-01).
+
+**Ce qui est vécu :** 3 kg repris (95 kg), la honte de l'argent (difficile de dire à Aydan que je ne pourrai pas verser les 300 € ce mois-ci), Noël sous obligation familiale, beaucoup de soutien porté pour Aydan (préménopause, plainte contre son ex, maladie) sans rien demander pour moi, la procrastination sur les vidéos Insta et TikTok, l'impression d'être un imposteur, la peur d'aller trop vite avec les couples comme avec Aydan, la fatigue et la confusion. En séance : la honte de ne pas avancer, la peur de l'échec sur un sujet important, l'armure de super-héros qui rend « fake », un projet trop mental, pas habité.
+
+**Ce qui progresse :**
+- Partager mes angoisses avec Aydan (sa mère, mes peurs) : de la vulnérabilité « pour moi ».
+- Poser mon besoin : lui dire que je préfère rester au calme pour le 31 plutôt que partir. Ni dominer, ni m'effacer.
+- Voir moi-même le lien entre le corps et le déséquilibre du soin.
+
+**Les insights (avec Claude) :**
+- **Le corps reparle.** Le soin donné sans rien demander, puis le poids qui monte : c'est la croyance « je mérite d'être vu comme quelqu'un qui souffre, mais je n'ai pas le droit de le dire » ([[202603231911 sport et diltsv2 avec humiliation et sois fort]]). Le corps formule une demande que la bouche ne fait pas. C'est la question de l'exercice 01 : présent ou porter ?
+- **Sauveur, puis victime.** Le triangle tourne : après avoir beaucoup porté, l'état de victime que je nomme moi-même.
+- **L'argent est l'expérience toute trouvée de l'exercice 02.** Dire à Aydan que je ne peux pas verser les 300 € ce mois-ci, c'est mettre à l'épreuve « il faut être fort pour être admiré » et « être fort, c'est mon rôle d'homme ». Je sais déjà qu'elle sera compréhensive : c'est la honte qui bloque, pas la réalité.
+- **Le projet : suivre la réponse.** Les vidéos Insta et TikTok ne prennent pas (initiées par la tête, audience inconnue, ton forcé). Substack produit des commentaires qui résonnent : c'est une réponse. Et Nicolas me contacte pour parler de mon avenir : c'est mon réseau (ligne 4) qui frappe. L'accepter, c'est aussi recevoir de l'aide plutôt que la vivre comme un sauvetage.
+- **L'imposteur et le premier couple.** Je n'ai pas encore accompagné de couple : c'est un fait, pas une imposture. Un Générateur apprend en faisant. Le premier accompagnement vaudra plus que la préparation.
+- **La même impatience partout.** Sur le tapis de yoga, avec Aydan (« pas le moment pour elle »), et dans la peur d'aller trop vite avec les couples. Ma propre note : s'élever, c'est être en paix avec chaque niveau ([[Explorer SD intégration et douceur]]). Rejoindre les gens là où ils sont est le vrai savoir-faire.
+- **Habiter la vision** (proposition de Regina) : passer d'un projet pensé à un projet ressenti dans le corps. C'est aussi le Générateur : le corps sait.
+- **La fatigue est réelle.** Argent, justice, enfants, métier, Aydan, Noël : c'est beaucoup. L'optimisme ne doit pas devenir une fuite du 7 : d'abord reconnaître la fatigue, puis se projeter.
+
+**Suite (une ou deux choses, pas plus) :**
+1. Dire à Aydan, simplement, la situation des 300 €. Noter ce qui se passe dans [[Exercice 02 - Les croyances du Sois fort]].
+2. Répondre à Nicolas si mon corps dit oui, comme à une opportunité plutôt qu'à un sauvetage.
+3. L'exercice « habiter ma vision » avec Regina, ou en séance avec Claude si je le souhaite.
+
+### 2026-12-10 : exercice « habiter ma vision », et sujets à traiter plus tard
+
+- Étape 1 (arriver dans le corps) : agitation dans le ventre, une forme dure par-dessus, de la honte à toucher mon ventre, de la peur, puis le juge (« est-ce que je procrastine ? »).
+- Recadrage demandé : l'exercice vise un **ancrage corporel positif de la vision** (ressentir le bien-être, la justesse du projet), pas un travail sur les résistances ou les parts. L'IFS reste avec Regina.
+- But de l'ancrage : redonner du sens à ce qui compte pour moi, et ne pas me laisser absorber par ce qui m'entoure.
+
+**Sujets à traiter plus tard (à ne pas mélanger avec l'exercice) :**
+- [ ] Je suis très touché par ce qui se passe autour de moi : ma mission à la BNP, la politique (élections présidentielles), le monde qui change, la vie du fils d'Aydan. D'habitude, je m'en détache (pas de contrôle, impuissance).
+- [ ] L'impression, que je sais être un jugement, que mon niveau Kegan 3 est plus présent en ce moment.

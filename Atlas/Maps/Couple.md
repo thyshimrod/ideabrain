@@ -61,6 +61,7 @@ tags:
 - [[202611271224 Une identité nouvelle tient par ses témoins, à commencer par le partenaire]] : une identité renouvelée ne tient que reconnue ; le couple vérifie l'ancien soi ou sculpte le nouveau, à condition de distinguer être vu et être approuvé, et de reconnaître l'autre en retour
 - [[202611271754 Un rôle choisi n'est pas un masque, le renouveau change le rapport aux rôles]] : quitter les rôles du jeu (Karpman), re-signer les rôles du lien ; celui qui change peut choisir à nouveau son partenaire, autrement
 - [[202611291547 La limite qui sépare devient la limite qui habite]] : dans le passage de Kegan 3 à 4, la limite d'abord sépare (colère, friction répétée), puis habite (tenue sans être imposée, d'où l'on voit les hameçons du groupe) ; la maison mature garde des portes et des fenêtres
+- [[202612101531 Un conseil de couple sans adresse devient une injonction]] : un conseil de couple est la stratégie d'un autre système ; lire pourquoi le couple ne fait pas ce qu'on lui conseille (attachement, honte, armure), profiler la rencontre (types, niveaux, stade du couple) comme hypothèse partagée, et vendre la précision comme l'expérience d'être lu juste plutôt que comme une recette
 
 ## Mes contenus
 - [[Brojects/Integral Pathways/produits/Couple integral/202601091546 couple integral|Couple intégral]] — pilotage du projet

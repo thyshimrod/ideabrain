@@ -87,6 +87,7 @@ tags:
 - [[202611151805 La gratitude par le besoin nourri]] : une estime de soi fondée sur la capacité à se nourrir
 - [[202611151130 Prêter le méta au couple en crise]] : le tiers et la structure qui tiennent le recul que le couple n’a pas encore
 - [[202611302226 Ce n'est pas vers qui l'on agit, c'est d'où l'on agit]] : demander d'où l'on agit plutôt que vers qui ; ne pas prêter son pourquoi à la personne qui sort de la conformité, et lire son refus comme un signe d'auto-autorat
+- [[202612101531 Un conseil de couple sans adresse devient une injonction]] : un conseil de couple est la stratégie d'un autre système ; lire pourquoi le couple ne fait pas ce qu'on lui conseille (attachement, honte, armure), profiler la rencontre (types, niveaux, stade du couple) comme hypothèse partagée, et vendre la précision comme l'expérience d'être lu juste plutôt que comme une recette
 
 ## Mes contenus
 - [[Zoimmeisdess]] — hub du projet
